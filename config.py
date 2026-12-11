@@ -1,0 +1,5 @@
+# Global Application Constants
+API_KEY = "NEXUS_SECRET_9981"
+DEBUG_MODE = True
+MAX_RETRY_COUNT = 5
+DEFAULT_TIMEOUT = 30
